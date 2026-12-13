@@ -2,13 +2,13 @@
  * Migara & Thamasha — Google Apps Script backend for RSVP and Wishes.
  *
  * Paste this whole file into Extensions > Apps Script > Code.gs of the sheet:
- * https://docs.google.com/spreadsheets/d/1ZX9DmtG4u_-7OGqJhbhGa0ZteCkDEfPr4NBmXsmEl6w/edit
+ * https://docs.google.com/spreadsheets/d/1cDh5DR_cRjEjtHXT0cnFL3h6YC_2tmqWxWAm-1P1uPo/edit
  *
  * Run `setupSheets` once from the editor to create the "RSVP" and "Wishes"
  * tabs with headers. They are also created automatically on first submission.
  */
 
-var SPREADSHEET_ID = '1ZX9DmtG4u_-7OGqJhbhGa0ZteCkDEfPr4NBmXsmEl6w';
+var SPREADSHEET_ID = '1cDh5DR_cRjEjtHXT0cnFL3h6YC_2tmqWxWAm-1P1uPo';
 
 var SHEETS = {
   RSVP: {

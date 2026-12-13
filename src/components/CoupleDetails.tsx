@@ -169,9 +169,9 @@ export const CoupleDetails: React.FC = () => {
                 </div>
 
                 {/* Oval Scratch Reveal Card in a gilt oval */}
-                <div className="mx-auto mb-12 w-52 h-[17rem] sm:w-64 sm:h-80 p-1.5 rounded-[50%] border border-[#A8833F]/70 shadow-[0_15px_30px_-10px_rgba(60,40,15,0.35)]">
+                <div className="mx-auto mb-20 w-56 h-[18.5rem] sm:w-72 sm:h-[23rem] p-1.5 rounded-[50%] border border-[#A8833F]/70 shadow-[0_15px_30px_-10px_rgba(60,40,15,0.35)]">
                   <div className="w-full h-full">
-                    <ScratchCard imageSrc="/couple/portrait.webp" text="Scratch to reveal" />
+                    <ScratchCard imageSrc="/couple/portrait.webp" alt="Migara and Thamasha" crestSrc="/crest-mt.png" revealedText="Forever begins" />
                   </div>
                 </div>
               </div>

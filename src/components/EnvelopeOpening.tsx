@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "motion/react";
 import { WEDDING } from "../config/wedding";
+import { getGuestNameFromPath } from "../lib/invite";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -15,9 +16,7 @@ const CardDivider = () => (
 export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () => void, onMusicStart?: () => void }) {
   const [opened, setOpened] = useState(false);
 
-  const params = new URLSearchParams(window.location.search);
-  const prefix = params.get('prefix');
-  const guestName = params.get('name');
+  const guestName = getGuestNameFromPath();
 
   useEffect(() => {
     if (opened) {
@@ -48,12 +47,19 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
         className="relative z-10 text-center mb-6 sm:mb-8"
       >
         <p className="font-engraved font-semibold uppercase tracking-[0.3em] text-[10px] sm:text-[11px] text-[#5E431A]">
-          {guestName ? 'Addressed to' : 'You are cordially invited'}
+          {guestName ? 'We cordially invite' : 'You are cordially invited'}
         </p>
         {guestName && (
-          <p className="font-script text-[2rem] sm:text-[2.4rem] leading-tight text-[#140D08] mt-1">
-            {prefix ? `${prefix} ` : ''}{guestName}
-          </p>
+          <>
+            <p className="font-script text-[2.5rem] sm:text-[3.2rem] leading-[1.15] text-[#140D08] mt-2 max-w-[90vw] sm:max-w-2xl [overflow-wrap:anywhere] [text-wrap:balance]">
+              {guestName}
+            </p>
+            <div className="flex items-center justify-center gap-3 w-36 mx-auto mt-3">
+              <span className="h-px flex-1 bg-gradient-to-l from-[#8E6E36] to-transparent" />
+              <span className="w-1.5 h-1.5 rotate-45 border border-[#8E6E36]" />
+              <span className="h-px flex-1 bg-gradient-to-r from-[#8E6E36] to-transparent" />
+            </div>
+          </>
         )}
       </motion.div>
 

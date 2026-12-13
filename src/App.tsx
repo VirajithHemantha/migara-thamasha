@@ -2,7 +2,6 @@ import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Music, VolumeX } from 'lucide-react';
 import { Toaster } from 'sonner';
-import { getGuestNameFromPath } from './lib/invite';
 
 import { EnvelopeOpening } from './components/EnvelopeOpening';
 import { IntroVideo } from './components/IntroVideo';
@@ -93,7 +92,7 @@ export default function App() {
         {isMusicPlaying ? <Music className="w-5 h-5 sm:w-6 sm:h-6" /> : <VolumeX className="w-5 h-5 sm:w-6 sm:h-6" />}
       </motion.button>
 
-      <Hero guestName={getGuestNameFromPath()} />
+      <Hero />
       <CoupleDetails />
       <Location />
       <Countdown targetDate={WEDDING_DATE} />

@@ -1,9 +1,8 @@
 import { getGuestNameFromPath } from './invite';
 
 // Web App URL from Apps Script (Deploy > Manage deployments).
-// Left empty in the template: forms still show their thank-you state but nothing is saved
-// and no wishes are loaded. Paste a URL here (or set VITE_GOOGLE_APPS_SCRIPT_URL) to enable.
-export const SCRIPT_URL: string = import.meta.env.VITE_GOOGLE_APPS_SCRIPT_URL ?? '';
+export const SCRIPT_URL: string =
+  'https://script.google.com/macros/s/AKfycbxtcS5NMbxc0MTNzN3XVLHcQ8sj651YIyfIKeu7faw1Rtv4uzRHQmsA3zuExJ7AV9sm5g/exec';
 
 export const submitToSheet = async (sheet: 'RSVP' | 'Wishes', data: Record<string, string>) => {
   // URL-encoded body is a "simple" request, so it avoids CORS preflight and

@@ -1,10 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 
-interface HeroProps {
-  guestName?: string | null;
-}
-
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const fadeUp = (delay: number) => ({
@@ -56,7 +52,7 @@ const specks = [
   { left: '74%', size: 1.5, dur: 19, delay: 13 },
 ];
 
-export const Hero: React.FC<HeroProps> = ({ guestName }) => {
+export const Hero: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
   const { scrollY } = useScroll();
   const y = useTransform(scrollY, [0, 1000], [0, 160]);
@@ -225,18 +221,6 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             </p>
             <p className={`font-serif italic font-semibold text-[14px] sm:text-[15px] ${GOLD}`}>Madapatha, Piliyandala</p>
           </motion.div>
-
-          {guestName && (
-            <motion.div {...fadeUp(3.1)} className="mt-[1.8vh] sm:mt-4 flex flex-col items-center">
-              <span className={`font-engraved font-semibold uppercase tracking-[0.28em] text-[8.5px] sm:text-[9px] ${GOLD}`}>
-                We cordially invite
-              </span>
-              <span className={`font-script text-[1.7rem] sm:text-3xl ${INK} leading-tight text-center px-4`}>{guestName}</span>
-              <span className={`font-serif italic font-medium text-[13px] sm:text-[14px] ${SEPIA}`}>
-                to celebrate our special day with us
-              </span>
-            </motion.div>
-          )}
         </motion.div>
 
         {/* Scroll cue inside the lower medallion */}
