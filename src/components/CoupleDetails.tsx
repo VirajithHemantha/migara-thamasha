@@ -151,10 +151,10 @@ export const CoupleDetails: React.FC = () => {
               {/* Heading */}
               <div className="text-center relative z-10">
                 <img
-                  src="/crest-mt.png"
+                  src="/logo.webp"
                   alt=""
-                  className="w-16 sm:w-20 mx-auto mb-5 mix-blend-multiply"
-                  style={{ filter: 'sepia(0.75) saturate(1.1) brightness(0.7) contrast(1.2)' }}
+                  className="w-28 sm:w-32 mx-auto mb-5"
+                  style={{ filter: 'brightness(0.82) contrast(1.1) drop-shadow(0 1px 1px rgba(70,45,12,0.35))' }}
                 />
                 <p className="font-engraved font-semibold uppercase tracking-[0.4em] pl-[0.4em] text-[11px] sm:text-xs text-[#5E431A]">
                   The Families
@@ -171,7 +171,7 @@ export const CoupleDetails: React.FC = () => {
                 {/* Oval Scratch Reveal Card in a gilt oval */}
                 <div className="mx-auto mb-20 w-56 h-[18.5rem] sm:w-72 sm:h-[23rem] p-1.5 rounded-[50%] border border-[#A8833F]/70 shadow-[0_15px_30px_-10px_rgba(60,40,15,0.35)]">
                   <div className="w-full h-full">
-                    <ScratchCard imageSrc="/couple/portrait.webp" alt="Migara and Thamasha" crestSrc="/crest-mt.png" revealedText="Forever begins" />
+                    <ScratchCard imageSrc="/couple/portrait.webp" alt="Migara and Thamasha" crestSrc="/logo-engraved.webp" revealedText="Forever begins" />
                   </div>
                 </div>
               </div>

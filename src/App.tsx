@@ -134,10 +134,10 @@ export default function App() {
         >
           {/* Crest, gilded */}
           <img
-            src="/crest-mt.png"
+            src="/logo.webp"
             alt="Migara and Thamasha Crest"
-            className="w-24 sm:w-28 mb-8 mix-blend-screen"
-            style={{ filter: 'invert(1) sepia(1) saturate(2.2) hue-rotate(-12deg) brightness(0.85)' }}
+            className="w-36 sm:w-44 mb-8"
+            style={{ filter: 'drop-shadow(0 6px 14px rgba(0,0,0,0.5))' }}
           />
 
           <p className="font-serif italic font-medium text-2xl sm:text-3xl leading-snug text-[#F3E9D2] drop-shadow-md max-w-md">

@@ -63,10 +63,10 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.5, ease }}
-          src="/crest-mt.png"
+          src="/logo.webp"
           alt="Migara and Thamasha Crest"
-          className="w-24 sm:w-28 mx-auto mix-blend-multiply"
-          style={{ filter: 'sepia(0.75) saturate(1.1) brightness(0.7) contrast(1.2)' }}
+          className="w-32 sm:w-40 mx-auto"
+          style={{ filter: 'brightness(0.82) contrast(1.1) drop-shadow(0 1px 1px rgba(70,45,12,0.35))' }}
         />
 
         <motion.div

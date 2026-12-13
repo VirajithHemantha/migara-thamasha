@@ -73,8 +73,7 @@ const paintFoil = (ctx: CanvasRenderingContext2D, w: number, h: number, crest: H
     const cw = w * 0.42;
     const ch = cw * (crest.height / crest.width);
     ctx.save();
-    ctx.globalCompositeOperation = 'multiply';
-    ctx.globalAlpha = 0.72;
+    ctx.globalAlpha = 0.85;
     ctx.drawImage(crest, (w - cw) / 2, h * 0.17, cw, ch);
     ctx.restore();
   }

@@ -124,10 +124,10 @@ export const Hero: React.FC = () => {
           {/* Crest */}
           <motion.img
             {...fadeUp(0.5)}
-            src="/crest-mt.png"
+            src="/logo.webp"
             alt="Migara and Thamasha Crest"
-            className="w-[min(26vw,13svh)] max-w-[7.5rem] sm:w-28 h-auto object-contain mix-blend-multiply"
-            style={{ filter: 'sepia(0.75) saturate(1.1) hue-rotate(-8deg) brightness(0.7) contrast(1.2)' }}
+            className="w-[min(34vw,17svh)] max-w-[9rem] sm:w-36 h-auto object-contain"
+            style={{ filter: 'brightness(0.82) contrast(1.1) drop-shadow(0 1px 1px rgba(70,45,12,0.35))' }}
           />
 
           <motion.p
