@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Loader2 } from 'lucide-react';
+import { WEDDING } from '../config/wedding';
 import { submitToSheet } from '../lib/sheets';
 
 export const RSVPForm: React.FC = () => {
@@ -37,7 +38,7 @@ export const RSVPForm: React.FC = () => {
   return (
     <div className="w-full relative overflow-hidden bg-[#141C15] py-20 sm:py-28 px-4 flex items-center justify-center">
       {/* Background photograph, washed in candlelit forest green */}
-      <div className="absolute inset-0 bg-[url('/pre/gallery-1.webp')] bg-cover bg-[center_35%] opacity-45 pointer-events-none" />
+      <div className="absolute inset-0 bg-[url('/00.jpg')] bg-cover bg-[center_35%] opacity-45 pointer-events-none" />
       <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 50% 35%, rgba(36,49,39,0.55) 0%, rgba(20,28,21,0.8) 60%, rgba(14,20,15,0.92) 100%)' }} />
       <div className="absolute inset-0 opacity-[0.08] mix-blend-overlay pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
 
@@ -153,13 +154,11 @@ export const RSVPForm: React.FC = () => {
               )}
             </AnimatePresence>
 
+            {WEDDING.rsvpContacts.length > 0 && (
             <div className="mt-14 pt-8 border-t border-[#A8833F]/40">
               <p className="font-engraved font-semibold uppercase tracking-[0.3em] text-[10px] text-[#5E431A] mb-4">RSVP Contacts</p>
               <div className="space-y-3">
-                {[
-                  { name: 'W.A.S. Kumara', phone: '0777 538717' },
-                  { name: 'W.P.C. Lakshitha', phone: '071 9319741' },
-                ].map((c) => (
+                {WEDDING.rsvpContacts.map((c) => (
                   <a key={c.phone} href={`tel:${c.phone.replace(/\s/g, '')}`} className="block group">
                     <span className="font-serif italic font-medium text-lg text-[#33241A]">{c.name}</span>
                     <span className="block font-engraved font-semibold tracking-[0.18em] text-[13px] text-[#140D08] group-hover:text-[#8E6E36] transition-colors">{c.phone}</span>
@@ -167,6 +166,7 @@ export const RSVPForm: React.FC = () => {
                 ))}
               </div>
             </div>
+            )}
           </div>
         </div>
       </motion.div>

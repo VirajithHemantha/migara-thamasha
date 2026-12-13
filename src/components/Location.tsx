@@ -7,23 +7,13 @@ const ease = [0.22, 1, 0.36, 1] as const;
 export const Location: React.FC = () => {
   const venues = [
     {
-      numeral: 'I',
-      title: "Holy Mass",
-      name: "St. Joseph's Church",
-      town: "Wennappuwa",
-      detail: "Eleven o'clock in the morning",
-      mapUrl: "https://maps.app.goo.gl/search/St.+Joseph's+Church,+Wennappuwa",
-      image: "/12345.jpg",
+      title: "The Wedding",
+      name: "Vinrich Lake Resort",
+      town: "Madapatha, Piliyandala",
+      detail: "Thursday, the twenty-fifth of February",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Vinrich+Lake+Resort+Madapatha+Piliyandala",
+      image: "/ballroom.jpg",
     },
-    {
-      numeral: 'II',
-      title: "Homecoming",
-      name: "Avenara Gangaara Hotel",
-      town: "Wennappuwa",
-      detail: "Celebration to follow",
-      mapUrl: "https://maps.google.com/maps?q=Avenara+Gangaara+Hotel,+Wennappuwa",
-      image: "/Gemini_Generated_Image_iezaikiezaikieza.jpg",
-    }
   ];
 
   return (
@@ -43,7 +33,7 @@ export const Location: React.FC = () => {
           className="text-center mb-14 sm:mb-20"
         >
           <p className="font-engraved font-semibold uppercase tracking-[0.42em] pl-[0.42em] text-[11px] sm:text-xs text-[#C6AA76]">
-            The Venues
+            The Venue
           </p>
           <h2 className="font-script text-[3.2rem] sm:text-7xl leading-[1.15] text-[#F3E9D2] mt-1">
             Where we celebrate
@@ -96,11 +86,6 @@ export const Location: React.FC = () => {
                       transition={{ duration: 1.8, ease, delay: 0.2 + index * 0.15 }}
                       className="absolute inset-0 origin-top bg-[#141C15]"
                     />
-                  </div>
-
-                  {/* Numeral medallion */}
-                  <div className="absolute left-1/2 -bottom-5 -translate-x-1/2 w-10 h-10 rounded-full bg-[#141C15] border border-[#C6AA76] flex items-center justify-center shadow-[0_6px_14px_rgba(0,0,0,0.5)]">
-                    <span className="font-engraved font-semibold text-[13px] text-[#E6D3A3]">{venue.numeral}</span>
                   </div>
                 </div>
 

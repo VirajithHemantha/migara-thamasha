@@ -14,6 +14,9 @@ import { RSVPForm } from './components/RSVPForm';
 import { WishesSection } from './components/WishesSection';
 import { FallingGoldLeaf } from './components/FallingGoldLeaf';
 
+// Start of the day in Sri Lanka; set the hour once the ceremony time is confirmed.
+const WEDDING_DATE = new Date('2027-02-25T00:00:00+05:30');
+
 export default function App() {
   const [appState, setAppState] = useState<'envelope' | 'video' | 'invitation'>('envelope');
   const [isMusicPlaying, setIsMusicPlaying] = useState(false);
@@ -74,8 +77,6 @@ export default function App() {
     );
   }
 
-  const weddingDate = new Date("2027-02-14T11:00:00");
-
   return (
     <div className="font-sans text-stone-800 bg-brand-ivory overflow-hidden selection:bg-brand-beige-deep/20">
       <Toaster position="top-center" />
@@ -95,7 +96,7 @@ export default function App() {
       <Hero guestName={getGuestNameFromPath()} />
       <CoupleDetails />
       <Location />
-      <Countdown targetDate={weddingDate} />
+      <Countdown targetDate={WEDDING_DATE} />
       <RSVPForm />
       <div>
         <WishesSection />
@@ -110,8 +111,8 @@ export default function App() {
           transition={{ duration: 10, ease: "easeOut" }}
         >
           <img
-            src="/pre/gallery-4.webp"
-            alt="Chalani and Achintha sunset"
+            src="/couple/wide.webp"
+            alt="Migara and Thamasha"
             className="w-full h-full object-cover opacity-55"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0E140F] via-[#0E140F]/70 to-[#0E140F]/40" />
@@ -134,8 +135,8 @@ export default function App() {
         >
           {/* Crest, gilded */}
           <img
-            src="/bgr.png"
-            alt="Chalani and Achintha Crest"
+            src="/crest-mt.png"
+            alt="Migara and Thamasha Crest"
             className="w-24 sm:w-28 mb-8 mix-blend-screen"
             style={{ filter: 'invert(1) sepia(1) saturate(2.2) hue-rotate(-12deg) brightness(0.85)' }}
           />
@@ -154,10 +155,10 @@ export default function App() {
             With love
           </p>
           <h2 className="font-script text-[3.6rem] sm:text-8xl leading-[1.15] text-[#F6EEDC] drop-shadow-lg">
-            Chalani &amp; Achintha
+            Migara &amp; Thamasha
           </h2>
           <span className="font-engraved font-semibold tracking-[0.45em] pl-[0.45em] text-[11px] sm:text-xs text-[#E6D3A3] mt-2">
-            14 · 02 · 2027
+            25 · 02 · 2027
           </span>
 
           <div className="mt-20 pt-6 border-t border-[#C6AA76]/25 w-full max-w-xs">

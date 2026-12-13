@@ -82,7 +82,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
           style={{ filter: 'drop-shadow(0 30px 35px rgba(40,30,15,0.35)) drop-shadow(0 6px 10px rgba(40,30,15,0.2))' }}
         >
         <motion.img
-          src="/Forest_Green_Royal_Crest_Envelope-removebg-preview.png"
+          src="/envelope-mt.png"
           alt="Sealed invitation envelope"
           draggable={false}
           initial={false}
@@ -127,7 +127,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
           >
             <img
               src="/Forest_Green_Botanical_Wedding_Invitation-removebg-preview.png"
-              alt={`${WEDDING.brideName} & ${WEDDING.groomName} wedding invitation`}
+              alt={`${WEDDING.groomName} & ${WEDDING.brideName} wedding invitation`}
               draggable={false}
               className="w-full h-full object-contain select-none"
               style={{ filter: 'drop-shadow(0 30px 35px rgba(40,30,15,0.35)) drop-shadow(0 6px 10px rgba(40,30,15,0.2))' }}
@@ -143,12 +143,12 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
               </p>
               <CardDivider />
               <p className="font-script text-[10.5cqw] leading-[1.05] my-[2cqw]">
-                {WEDDING.brideName} &amp;
-                <span className="block pl-[8cqw]">{WEDDING.groomName}</span>
+                {WEDDING.groomName} &amp;
+                <span className="block pl-[4cqw]">{WEDDING.brideName}</span>
               </p>
               <CardDivider />
               <p className="font-engraved font-semibold tracking-[0.22em] pl-[0.22em] text-[3.3cqw]">
-                14 · 02 · 2027
+                25 · 02 · 2027
               </p>
             </div>
           </motion.div>

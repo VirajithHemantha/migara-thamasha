@@ -20,7 +20,7 @@ export const CoupleDetails: React.FC = () => {
       {/* 4a. Second Photo — Mobile: framed gallery print on forest green */}
       <div className="sm:hidden relative min-h-[100svh] w-full overflow-hidden bg-[#141C15] flex flex-col items-center justify-center px-6 py-12">
         {/* Photo tint + vignette */}
-        <img src="/pre/gallery-3.webp" alt="" aria-hidden className="absolute inset-0 w-full h-full object-cover scale-125 blur-2xl opacity-50" />
+        <img src="/couple/wide.webp" alt="" aria-hidden className="absolute inset-0 w-full h-full object-cover scale-125 blur-2xl opacity-50" />
         <div className="absolute inset-0" style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(20,28,21,0.25) 0%, rgba(14,20,15,0.85) 80%)' }} />
         <div className="absolute inset-0 opacity-[0.08] mix-blend-overlay pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
 
@@ -56,14 +56,14 @@ export const CoupleDetails: React.FC = () => {
         >
           <div className="relative w-full aspect-[9/10] overflow-hidden rounded-t-[999px] border border-[#C6AA76]/40">
             <motion.img
-              src="/pre/gallery-3.webp"
-              alt="Chalani and Achintha"
+              src="/couple/wide.webp"
+              alt="Migara and Thamasha"
               initial={{ scale: 1.15 }}
               whileInView={{ scale: 1 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 6, ease: 'easeOut' }}
               className="w-full h-full object-cover"
-              style={{ objectPosition: '50% 40%' }}
+              style={{ objectPosition: '54% 50%' }}
             />
             {/* Soft gilt sheen */}
             <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/25 via-transparent to-[#F3E9D2]/10" />
@@ -85,33 +85,33 @@ export const CoupleDetails: React.FC = () => {
           transition={{ duration: 1.4, delay: 0.5 }}
           className="relative z-10 mt-6 text-center"
         >
-          <p className="font-script text-[2.6rem] leading-none text-[#E6D3A3]">Chalani &amp; Achintha</p>
-          <p className="font-engraved font-semibold tracking-[0.4em] pl-[0.4em] text-[10px] text-[#C6AA76] mt-3">14 · 02 · 2027</p>
+          <p className="font-script text-[2.6rem] leading-none text-[#E6D3A3]">Migara &amp; Thamasha</p>
+          <p className="font-engraved font-semibold tracking-[0.4em] pl-[0.4em] text-[10px] text-[#C6AA76] mt-3">25 · 02 · 2027</p>
         </motion.div>
       </div>
 
       {/* 4b. Second Photo — Desktop: cinematic full-bleed reveal */}
-      <div className="hidden sm:flex relative h-screen w-full items-start justify-center overflow-hidden bg-brand-beige-deep">
+      <div className="hidden sm:flex relative h-screen w-full items-end justify-center overflow-hidden bg-brand-beige-deep">
         <motion.div
           className="absolute inset-0 w-full h-full"
           style={{ clipPath }}
         >
           <motion.div className="relative w-full h-full" style={{ scale }}>
             <img
-              src="/pre/gallery-3.webp"
-              alt="Chalani and Achintha"
+              src="/couple/wide.webp"
+              alt="Migara and Thamasha"
               className="w-full h-full object-cover"
-              style={{ objectPosition: 'center 38%' }}
+              style={{ objectPosition: 'center top' }}
             />
           </motion.div>
           {/* Subtle film-grain overlay */}
           <div className="absolute inset-0 opacity-20 mix-blend-overlay pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]" />
-          {/* Cinematic lighting gradient (darker at the top so the wording stays readable) */}
-          <div className="absolute inset-0 bg-gradient-to-b from-brand-mocha/60 via-transparent to-transparent h-1/3" />
+          {/* Cinematic lighting gradient (darker at the bottom so the wording stays readable) */}
+          <div className="absolute inset-0 top-auto h-1/2 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />
         </motion.div>
 
         <motion.div 
-          className="relative z-10 text-center px-6 max-w-xl pt-10 sm:pt-14"
+          className="relative z-10 text-center px-6 max-w-3xl pb-14"
           style={{ opacity }}
         >
           <p className="font-serif italic text-2xl sm:text-4xl text-brand-champagne drop-shadow-[0_2px_8px_rgba(0,0,0,0.7)] leading-snug">
@@ -127,7 +127,7 @@ export const CoupleDetails: React.FC = () => {
       {/* 6. Family Details — engraved stationery card */}
       <div className="relative flex justify-center px-4 py-20 sm:py-32 overflow-hidden bg-[#F3ECDF]">
         <div className="absolute inset-0 pointer-events-none">
-          <img src="/pre/gallery-1.webp" alt="" className="w-full h-full object-cover opacity-60" />
+          <img src="/00.jpg" alt="" className="w-full h-full object-cover opacity-60" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(250,246,238,0.55)_0%,rgba(236,226,208,0.35)_100%)]" />
           <div className="absolute inset-0 opacity-40 mix-blend-multiply bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
         </div>
@@ -151,7 +151,7 @@ export const CoupleDetails: React.FC = () => {
               {/* Heading */}
               <div className="text-center relative z-10">
                 <img
-                  src="/bgr.png"
+                  src="/crest-mt.png"
                   alt=""
                   className="w-16 sm:w-20 mx-auto mb-5 mix-blend-multiply"
                   style={{ filter: 'sepia(0.75) saturate(1.1) brightness(0.7) contrast(1.2)' }}
@@ -171,7 +171,7 @@ export const CoupleDetails: React.FC = () => {
                 {/* Oval Scratch Reveal Card in a gilt oval */}
                 <div className="mx-auto mb-12 w-52 h-[17rem] sm:w-64 sm:h-80 p-1.5 rounded-[50%] border border-[#A8833F]/70 shadow-[0_15px_30px_-10px_rgba(60,40,15,0.35)]">
                   <div className="w-full h-full">
-                    <ScratchCard imageSrc="/pre/gallery-2.webp" text="Scratch to reveal" />
+                    <ScratchCard imageSrc="/couple/portrait.webp" text="Scratch to reveal" />
                   </div>
                 </div>
               </div>
@@ -184,14 +184,14 @@ export const CoupleDetails: React.FC = () => {
                   className="flex-1 flex flex-col items-center"
                 >
                   <p className="font-engraved font-semibold uppercase tracking-[0.3em] pl-[0.3em] text-[10px] text-[#5E431A]">The Groom</p>
-                  <h3 className="font-script text-[3.2rem] sm:text-6xl leading-[1.15] text-[#140D08]">Achintha</h3>
+                  <h3 className="font-script text-[3.2rem] sm:text-6xl leading-[1.15] text-[#140D08]">Migara</h3>
                   <p className="font-serif italic font-medium text-base sm:text-lg text-[#33241A] mb-4">beloved son of</p>
                   <p className="font-engraved font-semibold text-[13px] sm:text-[15px] tracking-[0.06em] leading-relaxed text-[#140D08] max-w-[17rem]">
-                    Mr. W.P. Joseph Nihal Laxman Fernando
+                    Mr. Namal Nandisa Kumar
                   </p>
                   <span className="font-script text-[2rem] leading-none text-[#5E431A] my-1.5">&amp;</span>
-                  <p className="font-engraved font-semibold text-[13px] sm:text-[15px] tracking-[0.06em] text-[#140D08]">
-                    Mrs. S. Lalitha
+                  <p className="font-engraved font-semibold text-[13px] sm:text-[15px] tracking-[0.06em] leading-relaxed text-[#140D08] max-w-[17rem]">
+                    Mrs. Inoka Krishanthi Jayasinge Rupawatta
                   </p>
                 </motion.div>
 
@@ -209,10 +209,14 @@ export const CoupleDetails: React.FC = () => {
                   className="flex-1 flex flex-col items-center"
                 >
                   <p className="font-engraved font-semibold uppercase tracking-[0.3em] pl-[0.3em] text-[10px] text-[#5E431A]">The Bride</p>
-                  <h3 className="font-script text-[3.2rem] sm:text-6xl leading-[1.15] text-[#140D08]">Chalani</h3>
+                  <h3 className="font-script text-[3.2rem] sm:text-6xl leading-[1.15] text-[#140D08]">Thamasha</h3>
                   <p className="font-serif italic font-medium text-base sm:text-lg text-[#33241A] mb-4">beloved daughter of</p>
                   <p className="font-engraved font-semibold text-[13px] sm:text-[15px] tracking-[0.06em] leading-relaxed text-[#140D08]">
-                    Mr. W.A. Suresh Kumara
+                    Mr. Dinesh Hemantha Caldera
+                  </p>
+                  <span className="font-script text-[2rem] leading-none text-[#5E431A] my-1.5">&amp;</span>
+                  <p className="font-engraved font-semibold text-[13px] sm:text-[15px] tracking-[0.06em] leading-relaxed text-[#140D08]">
+                    Mrs. Dilani Devika Ruston
                   </p>
                 </motion.div>
 

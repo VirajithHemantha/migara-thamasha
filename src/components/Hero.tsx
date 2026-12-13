@@ -128,8 +128,8 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
           {/* Crest */}
           <motion.img
             {...fadeUp(0.5)}
-            src="/bgr.png"
-            alt="Chalani and Achintha Crest"
+            src="/crest-mt.png"
+            alt="Migara and Thamasha Crest"
             className="w-[min(26vw,13svh)] max-w-[7.5rem] sm:w-28 h-auto object-contain mix-blend-multiply"
             style={{ filter: 'sepia(0.75) saturate(1.1) hue-rotate(-8deg) brightness(0.7) contrast(1.2)' }}
           />
@@ -161,7 +161,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               style={letterpress}
               className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15] -mb-[1vh]`}
             >
-              Chalani
+              Migara
             </motion.h1>
 
             <div className="flex items-center justify-center gap-3 w-[62%] my-[0.4vh]">
@@ -189,7 +189,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               style={letterpress}
               className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15]`}
             >
-              Achintha
+              Thamasha
             </motion.h1>
           </div>
 
@@ -200,9 +200,9 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             className="mt-[2.2vh] sm:mt-4 grid grid-cols-[1fr_auto_1fr] items-center w-full max-w-[17rem]"
           >
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
-              Sunday
+              Thursday
             </span>
-            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>14</span>
+            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>25</span>
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
               February
             </span>
@@ -218,12 +218,12 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
           {/* Ceremony */}
           <motion.div {...fadeUp(2.7)} style={letterpress} className="mt-[2vh] sm:mt-4 flex flex-col items-center">
             <p className={`font-serif italic font-medium text-[15px] sm:text-[17px] ${SEPIA}`}>
-              Holy Mass at eleven o&rsquo;clock in the morning
+              to be celebrated at
             </p>
             <p className={`font-engraved font-semibold uppercase tracking-[0.18em] text-[12px] sm:text-[14px] ${INK} mt-[0.8vh]`}>
-              St. Joseph&rsquo;s Church
+              Vinrich Lake Resort
             </p>
-            <p className={`font-serif italic font-semibold text-[14px] sm:text-[15px] ${GOLD}`}>Wennappuwa, Sri Lanka</p>
+            <p className={`font-serif italic font-semibold text-[14px] sm:text-[15px] ${GOLD}`}>Madapatha, Piliyandala</p>
           </motion.div>
 
           {guestName && (

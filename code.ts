@@ -1,5 +1,5 @@
 /**
- * Chalani & Achintha — Google Apps Script backend for RSVP and Wishes.
+ * Migara & Thamasha — Google Apps Script backend for RSVP and Wishes.
  *
  * Paste this whole file into Extensions > Apps Script > Code.gs of the sheet:
  * https://docs.google.com/spreadsheets/d/1ZX9DmtG4u_-7OGqJhbhGa0ZteCkDEfPr4NBmXsmEl6w/edit
@@ -84,7 +84,7 @@ function doGet(e) {
     return jsonResponse_({ ok: true, wishes: wishes });
   }
 
-  return jsonResponse_({ ok: true, message: 'Chalani & Achintha wedding endpoint is running.' });
+  return jsonResponse_({ ok: true, message: 'Migara & Thamasha wedding endpoint is running.' });
 }
 
 /** Run once from the Apps Script editor to create both tabs with headers. */
