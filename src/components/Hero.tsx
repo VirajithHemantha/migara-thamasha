@@ -224,10 +224,20 @@ export const Hero: React.FC = () => {
         </motion.div>
 
         {/* Scroll cue inside the lower medallion */}
-        <motion.div style={{ opacity }} className="absolute bottom-[9.5%] inset-x-0 flex justify-center">
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 3.6, duration: 1 }}>
+        <motion.div style={{ opacity }} className="absolute bottom-[4%] inset-x-0 flex justify-center">
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 3.6, duration: 1 }}
+            className="flex flex-col items-center gap-1.5"
+          >
+            <span
+              className="font-engraved font-bold uppercase tracking-[0.3em] pl-[0.3em] text-[11px] sm:text-[12px] text-[#FBF4E4] bg-[#2B3A2E]/90 rounded-full px-4 py-1.5 border border-[#C6A766] shadow-[0_2px_10px_rgba(0,0,0,0.35)]"
+            >
+              Scroll Down
+            </span>
             <motion.div
-              className="w-px h-5 sm:h-6 bg-gradient-to-b from-[#8A6A33] to-transparent"
+              className="w-[1.5px] h-7 sm:h-8 bg-gradient-to-b from-[#5E431A] to-transparent"
               animate={{ scaleY: [0.3, 1, 0.3] }}
               transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
               style={{ transformOrigin: 'top' }}
